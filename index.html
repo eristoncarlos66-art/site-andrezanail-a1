@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ANDREZA MACEDO NAIL</title>
+    <meta name="description" content="ANDREZA MACEDO NAIL — manicure elegante, acolhedora e profissional." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top">
+        <img src="logo.png" alt="Logo Studio " class="logo-img" />
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu">☰</button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Manicure • atendimento acolhedor e exclusivo</p>
+          <h1>Suas unhas, sua autoestima. Cuide de você hoje.</h1>
+          <p>
+            Um espaço pensado para quem ama detalhes, sofisticação e um cuidado que
+            celebra a beleza natural. Sua essência realçada em cada detalhe.
+          </p>
+          <button class="primary-btn" id="open-booking" type="button">Agendar Meu Horário</button>
+        </div>
+        <div class="hero-media">
+          <img
+            src="unha.png"
+            alt="Mãos com manicure elegante e refinada"
+          />
+        </div>
+      </section>
+
+      <section class="gallery-section">
+        <div class="section-intro">
+          <p class="eyebrow">Catálogo</p>
+          <h2>Serviços e valores</h2>
+        </div>
+
+        <div class="catalogue-visual">
+          <img
+            src="esmalte.png"
+            alt="Modelo com manicure elegante em tons nude"
+          />
+          <p>A sofisticação do design unida à durabilidade que você merece.</p>
+        </div>
+
+        <div class="catalogue-grid">
+          <div class="catalogue-card">
+            <h3>Aplicação</h3>
+            <ul>
+              <li>Unhas de Gel X <span>R$ 150,00</span></li>
+              <li>Unhas de Polygel <span>R$ 180,00</span></li>
+              <li>Banho de Gel <span>R$ 100,00</span></li>
+              <li>Blindagem <span>R$ 60,00</span></li>
+            </ul>
+          </div>
+
+          <div class="catalogue-card">
+            <h3>Manutenção</h3>
+            <ul>
+              <li>Unhas de Gel X <span>R$ 100,00</span></li>
+              <li>Unhas de Polygel <span>R$ 110,00</span></li>
+              <li>Banho de Gel <span>R$ 75,00</span></li>
+            </ul>
+          </div>
+
+          <div class="catalogue-card">
+            <h3>Decoração</h3>
+            <ul>
+              <li>Adesivos <span>R$ 10,00</span></li>
+              <li>Glitter <span>R$ 15,00</span></li>
+              <li>Pedraria <span>R$ 20,00</span></li>
+              <li>Encapsulado <span>R$ 35,00</span></li>
+              <li>Esmaltação <span>R$ 30,00</span></li>
+            </ul>
+          </div>
+
+          <div class="catalogue-card">
+            <h3>Manicure</h3>
+            <ul>
+              <li>Manicure <span>R$ 40,00</span></li>
+              <li>Pedicure <span>R$ 40,00</span></li>
+              <li>Pé e Mão <span>R$ 70,00</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking-section" id="booking-section" hidden>
+        <div class="section-intro">
+          <p class="eyebrow">Agendamento direto</p>
+          <h2>Reserve em poucos toques</h2>
+          <p>Uma experiência prática, simples e pensada para o seu celular.</p>
+        </div>
+
+        <form class="booking-form" id="booking-form">
+          <label>
+            <span>Nome completo</span>
+            <input type="text" name="name" placeholder="Seu nome" required />
+          </label>
+
+          <label>
+            <span>WhatsApp</span>
+            <input id="phone" name="whatsapp" type="text" placeholder="(11) 99999-9999" required />
+          </label>
+
+          <label>
+            <span>Serviço</span>
+            <select name="service" required>
+              <option value="">Selecione</option>
+              <option value="Unhas de Gel X — R$ 150,00">Unhas de Gel X — R$ 150,00</option>
+              <option value="Unhas de Polygel — R$ 180,00">Unhas de Polygel — R$ 180,00</option>
+              <option value="Banho de Gel — R$ 100,00">Banho de Gel — R$ 100,00</option>
+              <option value="Blindagem — R$ 60,00">Blindagem — R$ 60,00</option>
+              <option value="Manutenção de Gel X — R$ 100,00">Manutenção de Gel X — R$ 100,00</option>
+              <option value="Manutenção de Polygel — R$ 110,00">Manutenção de Polygel — R$ 110,00</option>
+              <option value="Manutenção de Banho de Gel — R$ 75,00">Manutenção de Banho de Gel — R$ 75,00</option>
+              <option value="Adesivos — R$ 10,00">Adesivos — R$ 10,00</option>
+              <option value="Glitter — R$ 15,00">Glitter — R$ 15,00</option>
+              <option value="Pedraria — R$ 20,00">Pedraria — R$ 20,00</option>
+              <option value="Encapsulado — R$ 35,00">Encapsulado — R$ 35,00</option>
+              <option value="Esmaltação — R$ 30,00">Esmaltação — R$ 30,00</option>
+              <option value="Manicure — R$ 40,00">Manicure — R$ 40,00</option>
+              <option value="Pedicure — R$ 40,00">Pedicure — R$ 40,00</option>
+              <option value="Pé e Mão — R$ 70,00">Pé e Mão — R$ 70,00</option>
+            </select>
+          </label>
+
+          <div class="calendar-panel">
+            <span>Selecione um dia</span>
+            <div class="calendar-header">
+              <button class="calendar-nav" id="prev-month" type="button">‹</button>
+              <strong id="calendar-month">Junho 2026</strong>
+              <button class="calendar-nav" id="next-month" type="button">›</button>
+            </div>
+            <div class="calendar-weekdays">
+              <span>Dom</span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span>
+            </div>
+            <div class="calendar-days" id="calendar-days"></div>
+            <input type="hidden" name="date" id="selected-date" required />
+          </div>
+
+          <div class="time-block">
+            <span>Horário</span>
+            <div class="time-grid" id="time-grid" role="listbox" aria-label="Horários disponíveis"></div>
+            <input type="hidden" name="time" id="selected-time" />
+          </div>
+
+          <button class="primary-btn submit-btn" type="submit">Confirmar Agendamento</button>
+        </form>
+
+        <div class="success-message" id="success-message" role="status" aria-live="polite"></div>
+
+        <div class="check-booking">
+          <h3>Consultar seu agendamento</h3>
+          <input type="text" id="lookup-phone" placeholder="Seu WhatsApp" />
+          <button class="ghost-btn" id="lookup-booking" type="button">Ver reserva</button>
+          <div id="lookup-result" class="lookup-result"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <p class="eyebrow">Horário</p>
+        <p>Terça a Domingo • 13:00 às 17:00</p>
+      </div>
+      <div>
+        <p class="eyebrow">Endereço</p>
+        <p>Rua Arara, 250 • Jardin Valéria</p>
+      </div>
+      <div>
+        <p class="eyebrow">Instagram</p>
+        <a href="https://www.instagram.com/andreza.macedo.nails" target="_blank" rel="noreferrer">@andreza.macedo.nails</a>
+      </div>
+      <button class="admin-link" id="admin-link" type="button">Clique para entrar</button>
+    </footer>
+
+    <div class="admin-modal" id="admin-modal" hidden aria-hidden="true" style="display:none;">
+      <div class="admin-card">
+        <button class="close-btn" id="close-admin" type="button" aria-label="Fechar painel">×</button>
+
+        <section id="admin-auth">
+          <p class="eyebrow">Painel da CEO</p>
+          <h2>Acesso exclusivo</h2>
+          <p>Digite a senha para visualizar os horários marcados.</p>
+          <form class="admin-auth-form" id="admin-auth-form">
+            <input type="password" id="admin-password" placeholder="Senha" required />
+            <button class="primary-btn" type="submit">Entrar</button>
+          </form>
+          <p class="auth-error" id="admin-error" hidden></p>
+        </section>
+
+        <section id="admin-dashboard" hidden>
+          <div class="admin-dashboard-header">
+            <div>
+              <p class="eyebrow">Hoje</p>
+              <h2>Horários marcados</h2>
+            </div>
+            <button class="ghost-btn" id="logout-admin" type="button">Sair</button>
+          </div>
+
+          <div class="admin-settings">
+            <h3>Editar dias e horários</h3>
+            <div class="setting-group">
+              <label>
+                <span>Dias de atendimento</span>
+                <select id="working-days" multiple>
+                  <option value="0">Domingo</option>
+                  <option value="1">Segunda</option>
+                  <option value="2">Terça</option>
+                  <option value="3">Quarta</option>
+                  <option value="4">Quinta</option>
+                  <option value="5">Sexta</option>
+                  <option value="6">Sábado</option>
+                </select>
+              </label>
+            </div>
+            <div class="setting-group">
+              <label>
+                <span>Horários disponíveis</span>
+                <input type="text" id="working-times" placeholder="09:00,10:30,14:00" />
+              </label>
+            </div>
+            <button class="primary-btn" id="save-settings" type="button">Salvar agenda</button>
+          </div>
+
+          <div id="admin-list" class="admin-list"></div>
+        </section>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
